@@ -3,720 +3,979 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abaya Qismina Dewasa Muslimah - Elegant & Luxury</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        :root {
-            --primary: #F8C8DC;
-            --secondary: #E2AFDE;
-            --accent: #D4A5A5;
-            --text: #5A5A5A;
-            --light: #FFF9FB;
-            --dark: #3A3A3A;
-            --gold: #D4AF37;
+    <title>Retro Shoulder Square Bag - Leather Bag</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#000000',
+                        charcoal: '#36454f',
+                        gold: '#d4af37',
+                        champagne: '#f7e7ce',
+                        white: '#ffffff',
+                    },
+                    fontFamily: {
+                        heading: ['Cormorant Garamond', 'serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.7s ease-out',
+                        'pulse-slow': 'pulse 3s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/css">
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
         }
         
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(54, 69, 79, 0.8) 100%);
         }
         
-        body {
-            background-color: var(--light);
-            color: var(--text);
-            line-height: 1.6;
+        .form-gradient {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(247, 231, 206, 0.2) 100%);
         }
         
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-        
-        /* Header */
-        header {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            padding: 20px 0;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .logo {
-            font-size: 24px;
-            font-weight: 700;
-            color: var(--light);
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
-        }
-        
-        .cta-button {
-            background-color: var(--accent);
-            color: white;
-            padding: 10px 25px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        
-        .cta-button:hover {
-            background-color: var(--dark);
-            transform: translateY(-2px);
-        }
-        
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            padding: 60px 0;
-            text-align: center;
-            color: white;
-        }
-        
-        .hero h1 {
-            font-size: 42px;
-            margin-bottom: 20px;
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
-        }
-        
-        .hero p {
-            font-size: 20px;
-            max-width: 800px;
-            margin: 0 auto 30px;
-        }
-        
-        .price-container {
-            background-color: white;
+        .price-tag {
+            position: relative;
             display: inline-block;
-            padding: 20px 40px;
-            border-radius: 10px;
-            margin-bottom: 30px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            padding: 0.5rem 1.5rem;
+            background: linear-gradient(135deg, #d4af37 0%, #f7e7ce 100%);
+            color: #000000;
+            font-weight: bold;
         }
         
-        .original-price {
-            text-decoration: line-through;
-            color: var(--text);
-            font-size: 24px;
-        }
-        
-        .discounted-price {
-            color: var(--accent);
-            font-size: 36px;
-            font-weight: 700;
-        }
-        
-        .discount-badge {
-            background-color: var(--gold);
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-weight: 600;
-            display: inline-block;
-            margin-left: 10px;
-        }
-        
-        .countdown {
-            font-size: 24px;
-            margin: 20px 0;
-            font-weight: 600;
-        }
-        
-        /* Product Gallery */
-        .gallery {
-            padding: 60px 0;
-        }
-        
-        .gallery h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            font-size: 32px;
-            color: var(--dark);
+        .price-tag::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid #d4af37;
         }
         
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 200px);
+            gap: 1rem;
         }
         
-        .gallery-item {
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
+        .gallery-item:first-child {
+            grid-column: 1 / 3;
+            grid-row: 1 / 3;
         }
         
-        .gallery-item:hover {
-            transform: scale(1.03);
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+            }
+            
+            .gallery-item:first-child {
+                grid-column: 1;
+                grid-row: 1;
+            }
         }
         
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-        
-        /* Features */
-        .features {
-            padding: 60px 0;
-            background-color: white;
-        }
-        
-        .features h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            font-size: 32px;
-            color: var(--dark);
-        }
-        
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-        
-        .feature-item {
-            text-align: center;
-            padding: 30px 20px;
-            border-radius: 10px;
-            background-color: var(--light);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
-        
-        .feature-icon {
-            font-size: 40px;
-            color: var(--accent);
-            margin-bottom: 20px;
-        }
-        
-        .feature-item h3 {
-            margin-bottom: 15px;
-            color: var(--dark);
-        }
-        
-        /* Testimonials */
-        .testimonials {
-            padding: 60px 0;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-        }
-        
-        .testimonials h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            font-size: 32px;
-        }
-        
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-        
-        .testimonial-item {
-            background-color: white;
-            padding: 30px;
-            border-radius: 10px;
-            color: var(--text);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-        }
-        
-        .testimonial-text {
-            font-style: italic;
-            margin-bottom: 20px;
-        }
-        
-        .testimonial-author {
-            font-weight: 600;
-            color: var(--dark);
-        }
-        
-        .stars {
-            color: var(--gold);
-            margin-bottom: 10px;
-        }
-        
-        /* FAQ */
-        .faq {
-            padding: 60px 0;
-        }
-        
-        .faq h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            font-size: 32px;
-            color: var(--dark);
-        }
-        
-        .faq-item {
-            margin-bottom: 20px;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 20px;
-        }
-        
-        .faq-question {
-            font-weight: 600;
-            font-size: 20px;
-            margin-bottom: 10px;
-            color: var(--dark);
-        }
-        
-        /* CTA Section */
-        .cta-section {
-            padding: 80px 0;
-            text-align: center;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-        }
-        
-        .cta-section h2 {
-            font-size: 36px;
-            margin-bottom: 20px;
-        }
-        
-        .cta-section p {
-            font-size: 20px;
-            max-width: 800px;
-            margin: 0 auto 40px;
-        }
-        
-        .big-button {
-            background-color: var(--accent);
-            color: white;
-            padding: 15px 40px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 20px;
-            transition: all 0.3s ease;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-            display: inline-block;
-        }
-        
-        .big-button:hover {
-            background-color: var(--dark);
-            transform: translateY(-3px);
-            box-shadow: 0 12px 20px rgba(0,0,0,0.3);
-        }
-        
-        /* Footer */
-        footer {
-            background-color: var(--dark);
-            color: white;
-            padding: 40px 0 20px;
-        }
-        
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 30px;
-            margin-bottom: 40px;
-        }
-        
-        .footer-column h3 {
-            margin-bottom: 20px;
-            font-size: 18px;
-        }
-        
-        .footer-column ul {
-            list-style: none;
-        }
-        
-        .footer-column ul li {
-            margin-bottom: 10px;
-        }
-        
-        .footer-column ul li a {
-            color: #ccc;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-        
-        .footer-column ul li a:hover {
-            color: white;
-        }
-        
-        .social-links {
-            display: flex;
-            gap: 15px;
-        }
-        
-        .social-links a {
-            color: white;
-            font-size: 20px;
-            transition: color 0.3s ease;
-        }
-        
-        .social-links a:hover {
-            color: var(--primary);
-        }
-        
-        .copyright {
-            text-align: center;
-            padding-top: 20px;
-            border-top: 1px solid #444;
-            color: #aaa;
-            font-size: 14px;
-        }
-        
-        /* Popup */
-        .popup {
+        .sticky-cta {
             position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
-            max-width: 300px;
-            transform: translateY(150%);
-            transition: transform 0.5s ease;
-            z-index: 1000;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            transform: translateY(100%);
+            transition: transform 0.3s ease-in-out;
         }
         
-        .popup.show {
+        .sticky-cta.visible {
             transform: translateY(0);
         }
         
-        .popup-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 10px;
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
         }
         
-        .popup-close {
-            background: none;
-            border: none;
-            font-size: 20px;
-            cursor: pointer;
-            color: var(--text);
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
         }
         
-        .popup-content {
-            display: flex;
-            align-items: center;
+        /* OrderOnline Form Custom Styling */
+        .ooef .orderonline-embed-form {
+            background: transparent !important;
+            border-radius: 12px !important;
+            padding: 2rem !important;
+            font-family: 'Open Sans', sans-serif !important;
         }
         
-        .popup-img {
-            width: 60px;
-            height: 60px;
-            border-radius: 5px;
-            margin-right: 15px;
-            object-fit: cover;
+        .ooef .oo-form-field {
+            margin-bottom: 1.5rem !important;
         }
         
-        .popup-text {
-            font-size: 14px;
+        .ooef .oo-form-field label {
+            color: #36454f !important;
+            font-weight: 600 !important;
+            margin-bottom: 0.5rem !important;
+            display: block !important;
+            font-family: 'Open Sans', sans-serif !important;
         }
         
-        .popup-text strong {
-            color: var(--accent);
+        .ooef input, .ooef select, .ooef textarea {
+            width: 100% !important;
+            padding: 0.75rem 1rem !important;
+            border-radius: 8px !important;
+            border: 1px solid #d4af37 !important;
+            background: rgba(255, 255, 255, 0.9) !important;
+            font-family: 'Open Sans', sans-serif !important;
+            transition: all 0.3s ease !important;
         }
         
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 32px;
-            }
-            
-            .hero p {
-                font-size: 18px;
-            }
-            
-            .price-container {
-                padding: 15px 30px;
-            }
-            
-            .original-price {
-                font-size: 20px;
-            }
-            
-            .discounted-price {
-                font-size: 28px;
-            }
+        .ooef input:focus, .ooef select:focus, .ooef textarea:focus {
+            outline: none !important;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.3) !important;
+        }
+        
+        .ooef .oo-btn-primary {
+            background: linear-gradient(135deg, #d4af37 0%, #f7e7ce 100%) !important;
+            color: #000000 !important;
+            border: none !important;
+            border-radius: 8px !important;
+            padding: 1rem 2rem !important;
+            font-weight: 700 !important;
+            font-size: 1.1rem !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            font-family: 'Cormorant Garamond', serif !important;
+            width: 100% !important;
+        }
+        
+        .ooef .oo-btn-primary:hover {
+            transform: translateY(-2px) !important;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+        }
+        
+        .ooef .oo-form-title {
+            font-family: 'Cormorant Garamond', serif !important;
+            color: #000000 !important;
+            font-weight: 700 !important;
+            font-size: 1.8rem !important;
+            text-align: center !important;
+            margin-bottom: 1.5rem !important;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b8941f;
         }
     </style>
 </head>
-<body>
+<body class="font-body text-charcoal bg-white antialiased">
     <!-- Header -->
-    <header>
-        <div class="container header-content">
-            <div class="logo">Abaya Qismina</div>
-            <a href="#order" class="cta-button">Pesan Sekarang</a>
+    <header class="fixed w-full z-50 glassmorphism">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="font-heading text-2xl font-bold text-gold">Leather Bag</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="hover:text-gold transition-colors">Fitur</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">Galeri</a>
+                <a href="#testimonials" class="hover:text-gold transition-colors">Testimoni</a>
+                <a href="#order" class="hover:text-gold transition-colors">Pesan</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gold">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden fixed inset-0 bg-black bg-opacity-80 z-50">
+            <div class="flex justify-end p-4">
+                <button id="close-menu" class="text-white text-2xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="flex flex-col items-center justify-center h-full space-y-8">
+                <a href="#features" class="text-white text-2xl font-heading hover:text-gold">Fitur</a>
+                <a href="#gallery" class="text-white text-2xl font-heading hover:text-gold">Galeri</a>
+                <a href="#testimonials" class="text-white text-2xl font-heading hover:text-gold">Testimoni</a>
+                <a href="#order" class="text-white text-2xl font-heading hover:text-gold">Pesan</a>
+            </div>
         </div>
     </header>
-    
+
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <h1>Abaya Qismina Dewasa Muslimah</h1>
-            <p>Elegant & Luxury - Tampil anggun dengan detail bordir emas premium yang mewah</p>
-            
-            <div class="price-container">
-                <span class="original-price">Rp445.000</span>
-                <span class="discounted-price">Rp245.000</span>
-                <span class="discount-badge">Diskon 45%</span>
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <img src="https://nava.orderonline.id/retro-shoulder-square-bag" alt="Retro Shoulder Square Bag" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 py-20 relative z-10 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0 animate-slide-up">
+                <div class="inline-block px-4 py-2 bg-gold text-black rounded-full mb-4 font-semibold">
+                    <span class="animate-pulse">🔥 BEST SELLER</span>
+                </div>
+                <h1 class="font-heading text-4xl md:text-6xl font-bold text-white mb-4">Retro Shoulder Square Bag</h1>
+                <p class="text-xl text-champagne mb-8">VERSATILE STYLE TRANSFORMATION - Untuk penampilan elegan siang hingga malam</p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4 mb-8">
+                    <div class="text-white">
+                        <span class="line-through text-lg">Rp 299.999</span>
+                        <span class="text-3xl font-bold text-gold block">Rp 186.956</span>
+                    </div>
+                    <div class="bg-red-600 text-white px-4 py-2 rounded-lg font-bold">
+                        <i class="fas fa-bolt mr-2"></i>Hemat 38%
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-8">
+                    <div class="flex items-center text-white">
+                        <i class="fas fa-truck-fast text-gold mr-2"></i>
+                        <span>Gratis Ongkir</span>
+                    </div>
+                    <div class="flex items-center text-white">
+                        <i class="fas fa-shield-alt text-gold mr-2"></i>
+                        <span>Garansi 1 Tahun</span>
+                    </div>
+                    <div class="flex items-center text-white">
+                        <i class="fas fa-undo-alt text-gold mr-2"></i>
+                        <span>Pengembalian 7 Hari</span>
+                    </div>
+                </div>
+                
+                <a href="#order" class="inline-block bg-gold text-black font-bold py-4 px-8 rounded-lg hover:bg-yellow-500 transition-colors transform hover:scale-105">
+                    <i class="fas fa-shopping-bag mr-2"></i>Pesan Sekarang
+                </a>
             </div>
             
-            <div class="countdown" id="countdown">
-                Promo berakhir dalam: 23:59:59
+            <div class="md:w-1/2 flex justify-center animate-float">
+                <img src="https://cdn.wshopon.com/image/8d9a1c0a8c0ae9f63aea734cb999468ab024ba64-800.webp" alt="Retro Shoulder Square Bag" class="w-full max-w-md rounded-lg shadow-2xl">
             </div>
-            
-            <a href="#order" class="cta-button">Dapatkan Sekarang</a>
         </div>
     </section>
-    
-    <!-- Product Gallery -->
-    <section class="gallery">
-        <div class="container">
-            <h2>Galeri Produk</h2>
+
+    <!-- Trust Badges -->
+    <section class="py-12 bg-champagne">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <div class="text-center">
+                    <div class="text-4xl text-gold font-bold mb-2">5.000+</div>
+                    <div class="text-charcoal">Pelanggan Puas</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl text-gold font-bold mb-2">4.9</div>
+                    <div class="text-charcoal">Rating (2.843 Ulasan)</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl text-gold font-bold mb-2">100%</div>
+                    <div class="text-charcoal">Original</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl text-gold font-bold mb-2">2+</div>
+                    <div class="text-charcoal">Tahun Garansi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-charcoal mb-4">Mengapa Memilih Retro Shoulder Square Bag?</h2>
+                <p class="text-lg text-charcoal max-w-3xl mx-auto">Tas premium dengan desain retro yang elegan dan fungsional untuk penampilan terbaik Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-sync-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">VERSATILE STYLE TRANSFORMATION</h3>
+                    <p class="text-charcoal">Dengan mudah berubah dari tampilan siang ke malam yang elegan. Tali yang dapat disesuaikan memungkinkan Anda mengenakannya dengan nyaman secara crossbody.</p>
+                </div>
+                
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gem text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">Material PU Leather Premium</h3>
+                    <p class="text-charcoal">Dibuat dari bahan kulit PU berkualitas tinggi yang tahan lama, mudah dibersihkan, dan terlihat mewah seperti kulit asli.</p>
+                </div>
+                
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-palette text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">3 Pilihan Warna Elegan</h3>
+                    <p class="text-charcoal">Tersedia dalam Black, Off White, dan Drill Brown yang cocok untuk berbagai gaya dan kesempatan.</p>
+                </div>
+                
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-compress-arrows-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">Desain Kompak & Fungsional</h3>
+                    <p class="text-charcoal">Ukuran persegi yang compact namun tetap mampu membawa essentials harian Anda dengan rapi dan stylish.</p>
+                </div>
+                
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-user-check text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">Khusus Pria Modern</h3>
+                    <p class="text-charcoal">Dirancang khusus untuk pria usia 25-60 tahun yang mengutamakan gaya dan fungsionalitas dalam penampilan sehari-hari.</p>
+                </div>
+                
+                <div class="bg-champagne p-8 rounded-2xl text-center transform hover:-translate-y-2 transition-transform">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gift text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-4">Paket Lengkap</h3>
+                    <p class="text-charcoal">Dapatkan tas beserta dust bag eksklusif untuk perlindungan tambahan dan kartu garansi resmi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-charcoal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-4">Galeri Produk</h2>
+                <p class="text-lg text-champagne max-w-3xl mx-auto">Jelajahi keindahan dan detail dari Retro Shoulder Square Bag</p>
+            </div>
+            
             <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_6217421750595683690.jpeg" alt="Abaya Qismina Model 1">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/29ba4ed27036fe6713421a8207d182c62786e856-800.webp" alt="Retro Shoulder Square Bag - Black" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
                 </div>
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_5151491750595682922.jpeg" alt="Abaya Qismina Model 2">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/d9d9262b96c53893d007810bb4d309b3357bb62e-800.webp" alt="Retro Shoulder Square Bag - Off White" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
                 </div>
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_8080851750595683993.jpeg" alt="Abaya Qismina Model 3">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/3d21a782c59ed4d5f8befad05a1bfe60acd71a2a-800.webp" alt="Retro Shoulder Square Bag - Drill Brown" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
                 </div>
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_6839561750595683944.jpeg" alt="Abaya Qismina Model 4">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/1f661b63f68a303900ccb6f5932f5a75c20bd8c2-800.webp" alt="Retro Shoulder Square Bag - Detail" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
                 </div>
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_8897541750595682978.jpeg" alt="Abaya Qismina Model 5">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/6d1afdfa4062a3a985ea9d4e625e3f243b143f90-800.webp" alt="Retro Shoulder Square Bag - Strap" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
                 </div>
-                <div class="gallery-item">
-                    <img src="https://cdn.orderonline.id/uploads/images_4829401750595682954.jpeg" alt="Abaya Qismina Model 6">
+                <div class="gallery-item rounded-xl overflow-hidden">
+                    <img src="https://cdn.wshopon.com/image/bd1b08206b006591ef1c07aa90aa06da56577265-800.jpeg" alt="Retro Shoulder Square Bag - Worn" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700 cursor-zoom-in">
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#order" class="inline-block bg-gold text-black font-bold py-3 px-6 rounded-lg hover:bg-yellow-500 transition-colors">
+                    <i class="fas fa-camera mr-2"></i>Lihat Semua Foto
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Options -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-charcoal mb-4">Pilihan Warna Eksklusif</h2>
+                <p class="text-lg text-charcoal max-w-3xl mx-auto">Temukan warna yang paling cocok dengan gaya Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-black rounded-2xl h-64 mb-6 flex items-center justify-center">
+                        <img src="https://cdn.wshopon.com/image/1f661b63f68a303900ccb6f5932f5a75c20bd8c2-800.webp" alt="Black Color" class="h-52 object-contain animate-float">
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-2">Black</h3>
+                    <p class="text-charcoal">Elegan dan serbaguna, cocok untuk segala kesempatan</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-champagne rounded-2xl h-64 mb-6 flex items-center justify-center">
+                        <img src="https://cdn.wshopon.com/image/bd1b08206b006591ef1c07aa90aa06da56577265-800.jpeg" alt="Off White Color" class="h-52 object-contain animate-float">
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-2">Off White</h3>
+                    <p class="text-charcoal">Sophisticated dan modern, untuk penampilan yang fresh</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-charcoal rounded-2xl h-64 mb-6 flex items-center justify-center">
+                        <img src="https://cdn.wshopon.com/image/6d1afdfa4062a3a985ea9d4e625e3f243b143f90-800.webp" alt="Drill Brown Color" class="h-52 object-contain animate-float">
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-2">Drill Brown</h3>
+                    <p class="text-charcoal">Klasik dan berkelas, memberikan kesan vintage yang timeless</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <!-- Features -->
-    <section class="features">
-        <div class="container">
-            <h2>Keunggulan Abaya Qismina</h2>
-            <div class="feature-grid">
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-tshirt"></i>
-                    </div>
-                    <h3>Bahan Premium</h3>
-                    <p>Dibuat dari bahan Chiffon Rose yang ringan dan mengalir anggun, dilapisi sepenuhnya dengan jersey lembut untuk kenyamanan maksimal.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-spa"></i>
-                    </div>
-                    <h3>Desain Elegan</h3>
-                    <p>Potongan A-line yang mengalir indah saat Anda berjalan dengan desain lapisan ruffle yang menciptakan siluet yang anggun.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-crown"></i>
-                    </div>
-                    <h3>Detail Mewah</h3>
-                    <p>Detail bordir emas premium di ujung lengan dan lapisan abaya menambahkan sentuhan mewah namun halus.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-gift"></i>
-                    </div>
-                    <h3>Paket Lengkap</h3>
-                    <p>Dilengkapi dengan syal tangan yang serasi, terbuat dari kain yang sama dan dihiasi dengan aksen emas.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
+
     <!-- Testimonials -->
-    <section class="testimonials">
-        <div class="container">
-            <h2>Apa Kata Pelanggan Kami?</h2>
-            <div class="testimonial-grid">
-                <div class="testimonial-item">
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Abayanya sangat nyaman dipakai dan bahannya adem. Bordir emasnya bikin tampilan jadi lebih mewah. Recomended banget!"</p>
-                    <p class="testimonial-author">- Siti Aisyah, Jakarta</p>
-                </div>
-                <div class="testimonial-item">
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Pas banget buat acara pernikahan teman. Banyak yang nanya beli dimana. Pelayanannya juga cepat dan ramah."</p>
-                    <p class="testimonial-author">- Rina Dewi, Bandung</p>
-                </div>
-                <div class="testimonial-item">
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <p class="testimonial-text">"Desainnya feminin banget dan jatuhnya pas di badan. Udah beli 2 warna karena diskonnya menggiurkan."</p>
-                    <p class="testimonial-author">- Maya Fitriani, Surabaya</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- FAQ -->
-    <section class="faq" id="faq">
-        <div class="container">
-            <h2>Pertanyaan yang Sering Diajukan</h2>
-            <div class="faq-item">
-                <h3 class="faq-question">Apa saja ukuran yang tersedia?</h3>
-                <p>Abaya Qismina tersedia dalam ukuran S, M, L, dan XL dengan cutting yang nyaman dan sesuai untuk tubuh wanita Asia.</p>
-            </div>
-            <div class="faq-item">
-                <h3 class="faq-question">Berapa lama waktu pengiriman?</h3>
-                <p>Waktu pengiriman 2-4 hari kerja untuk wilayah Jawa dan 3-7 hari kerja untuk luar Jawa setelah pembayaran dikonfirmasi.</p>
-            </div>
-            <div class="faq-item">
-                <h3 class="faq-question">Apakah bisa return atau tukar ukuran?</h3>
-                <p>Kami menerima penukaran ukuran dalam waktu 7 hari setelah barang diterima dengan syarat tag masih terpasang dan belum dicuci.</p>
-            </div>
-            <div class="faq-item">
-                <h3 class="faq-question">Metode pembayaran apa saja yang tersedia?</h3>
-                <p>Kami menerima transfer bank (BCA, Mandiri, BRI), e-wallet (OVO, Dana, ShopeePay), dan pembayaran via gerai retail (Alfamart, Indomaret).</p>
-            </div>
-        </div>
-    </section>
-    
-    <!-- CTA Section -->
-    <section class="cta-section" id="order">
-        <div class="container">
-            <h2>Jangan Lewatkan Kesempatan Ini!</h2>
-            <p>Dapatkan Abaya Qismina dengan diskon 45% hanya hari ini. Stok terbatas!</p>
-            
-            <div class="price-container" style="margin-bottom: 30px;">
-                <span class="original-price">Rp445.000</span>
-                <span class="discounted-price">Rp245.000</span>
-                <span class="discount-badge">Diskon 45%</span>
+    <section id="testimonials" class="py-20 bg-champagne">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-charcoal mb-4">Apa Kata Pelanggan Kami?</h2>
+                <p class="text-lg text-charcoal max-w-3xl mx-auto">Lihat pengalaman nyata dari ratusan pelanggan yang sudah menggunakan Retro Shoulder Square Bag</p>
             </div>
             
-            <a href="https://nava.orderonline.id/abaya-qismina-dewasa-muslimah" class="big-button">Pesan Sekarang</a>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-gold text-2xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-charcoal mb-4">"Tasnya kualitasnya premium banget! Bahannya tebal dan jahitannya rapi. Desainnya versatile, bisa dipakai buat kerja maupun acara casual."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-charcoal rounded-full flex items-center justify-center text-white font-bold mr-3">AR</div>
+                        <div>
+                            <div class="font-bold">Maulidah</div>
+                            <div class="text-sm text-charcoal">Jakarta</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-gold text-2xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-charcoal mb-4">"Warnanya persis seperti di gambar, leathernya juga bagus. Ukurannya pas tidak terlalu besar maupun kecil. Cocok untuk daily use."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-charcoal rounded-full flex items-center justify-center text-white font-bold mr-3">DS</div>
+                        <div>
+                            <div class="font-bold">Dwi Anggraini</div>
+                            <div class="text-sm text-charcoal">Bandung</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-gold text-2xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-charcoal mb-4">"Pengiriman cepat dan packingnya aman. Tasnya elegan banget, banyak temen yang nanya beli dimana. Worth it untuk harganya!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-charcoal rounded-full flex items-center justify-center text-white font-bold mr-3">RS</div>
+                        <div>
+                            <div class="font-bold">Rizky Nurahma</div>
+                            <div class="text-sm text-charcoal">Surabaya</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#order" class="inline-block bg-gold text-black font-bold py-3 px-6 rounded-lg hover:bg-yellow-500 transition-colors">
+                    <i class="fas fa-thumbs-up mr-2"></i>Bergabung dengan Pelanggan Puas Lainnya
+                </a>
+            </div>
         </div>
     </section>
-    
+
+    <!-- Pricing Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-gradient-to-r from-charcoal to-black rounded-3xl p-10 text-center text-white relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-gold rounded-full opacity-20"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-gold rounded-full opacity-20"></div>
+                
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6">Penawaran Spesial Hari Ini</h2>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-8">
+                    <div class="text-center">
+                        <div class="text-sm line-through opacity-80">Harga Normal</div>
+                        <div class="text-2xl line-through">Rp 299.999</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-sm">Harga Promo</div>
+                        <div class="text-4xl font-bold text-gold">Rp 186.956</div>
+                    </div>
+                    
+                    <div class="text-center bg-red-600 px-4 py-2 rounded-lg">
+                        <div class="text-sm">Anda Hemat</div>
+                        <div class="text-xl font-bold">Rp 113.043</div>
+                    </div>
+                </div>
+                
+                <div class="bg-black bg-opacity-50 rounded-xl p-4 mb-8">
+                    <div class="text-xl font-bold text-gold mb-2">⏰ Penawaran Terbatas!</div>
+                    <div class="grid grid-cols-3 gap-2 text-center" id="countdown">
+                        <div class="bg-charcoal rounded p-2">
+                            <div class="text-2xl font-bold" id="hours">12</div>
+                            <div class="text-sm">Jam</div>
+                        </div>
+                        <div class="bg-charcoal rounded p-2">
+                            <div class="text-2xl font-bold" id="minutes">45</div>
+                            <div class="text-sm">Menit</div>
+                        </div>
+                        <div class="bg-charcoal rounded p-2">
+                            <div class="text-2xl font-bold" id="seconds">30</div>
+                            <div class="text-sm">Detik</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap justify-center gap-4 mb-8">
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-gold mr-2"></i>
+                        <span>Gratis Ongkir Seluruh Indonesia</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-gold mr-2"></i>
+                        <span>Garansi 1 Tahun</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-gold mr-2"></i>
+                        <span>Bisa Bayar di Tempat (COD)</span>
+                    </div>
+                </div>
+                
+                <a href="#order" class="inline-block bg-gold text-black font-bold py-4 px-12 rounded-lg text-lg hover:bg-yellow-500 transition-colors transform hover:scale-105">
+                    <i class="fas fa-bolt mr-2"></i>Dapatkan Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="py-20 form-gradient">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto glassmorphism rounded-3xl overflow-hidden shadow-2xl">
+                <div class="md:flex">
+                    <div class="md:w-2/5 bg-charcoal p-8 text-white flex flex-col justify-center">
+                        <h2 class="font-heading text-3xl font-bold mb-6">Retro Shoulder Square Bag</h2>
+                        <div class="mb-6">
+                            <div class="text-sm line-through opacity-80">Harga Normal</div>
+                            <div class="text-xl line-through">Rp 299.999</div>
+                        </div>
+                        <div class="mb-6">
+                            <div class="text-sm">Harga Promo Hari Ini</div>
+                            <div class="text-3xl font-bold text-gold">Rp 186.956</div>
+                        </div>
+                        
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center">
+                                <i class="fas fa-check text-gold mr-2"></i>
+                                <span>Material PU Leather Premium</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check text-gold mr-2"></i>
+                                <span>3 Pilihan Warna Eksklusif</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check text-gold mr-2"></i>
+                                <span>Tali Adjustable yang Nyaman</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check text-gold mr-2"></i>
+                                <span>Garansi Resmi 1 Tahun</span>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-black bg-opacity-30 rounded-lg p-4">
+                            <div class="text-center text-gold font-bold mb-2">🚚 Gratis Ongkir</div>
+                            <div class="text-center text-sm">Seluruh Indonesia</div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-3/5 bg-white p-8">
+                        <h3 class="font-heading text-2xl font-bold text-center mb-6">Form Pemesanan</h3>
+                        <p class="text-center text-charcoal mb-8">Isi data diri Anda dengan benar untuk proses pemesanan</p>
+                        
+                        <!-- OrderOnline Embed Code -->
+                        <div class="ooef">
+                            <form class="orderonline-embed-form" data-username="nava" data-product-slug="retro-shoulder-square-bag" data-product-id="68a749bdc2df688b2e0e795d" id="oo-embed-form-retro-shoulder-square-bag-4524" data-origin="orderonline">
+                                <div class="ooef-loader">
+                                    <style>
+                                        .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                        @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                        .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                        .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                        .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                        @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                    </style>
+                                    <div aria-live="polite" role="status"><div>Loading...</div></div>
+                                </div>
+                            </form>
+                        </div>
+                        <script>
+                            if (typeof xLogError != 'function') {
+                                var xLogError = function (error) {
+                                    var req = new XMLHttpRequest();
+                                    var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                                    var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                                    req.open('POST', 'https://api.orderonline.id/log', true);
+                                    req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                                    req.send(params);
+                                };
+                            }
+                            try {
+                                if (typeof xEmbedScript != 'function') {
+                                    var xEmbedScript = function () {
+                                        !function(w, d, e, v, id, t, s) {
+                                            if (d.getElementById(id)) return;
+                                            t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                            s = d.getElementsByTagName(e)[0];
+                                            s.parentNode.insertBefore(t, s);
+                                        }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                                    };
+                                }
+                                if (typeof xEmbedInit != 'function') {
+                                    var xEmbedInit = function (w, n) {
+                                        if (w.ooe) return;
+                                        n = w.ooe = function() {
+                                            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                        };
+                                        if (!w._ooe) w._ooe = n;
+                                        n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                                    };
+                                }
+                                xEmbedInit(window);
+                                ooe('setup', 'redirect', 'https://nava.orderonline.id');
+                                ooe('init', '5f119cd08dcbdb2737678706', '68a749bdc2df688b2e0e795d', '68a749bdc2df688b2e0e795e', 'oo-embed-form-retro-shoulder-square-bag-4524', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":false});
+                                if (!window.jQuery) {
+                                    !function(w, d, e, v, id, t, s) {
+                                        if (d.getElementById(id)) return;
+                                        t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                        t.addEventListener('load', xEmbedScript);
+                                        s = d.getElementsByTagName(e)[0];
+                                        s.parentNode.insertBefore(t, s);
+                                    }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                                } else {
+                                    xEmbedScript();
+                                }
+                            } catch (e) {
+                                xLogError(e);
+                                throw e;
+                            }
+                        </script>
+                        <!-- End OrderOnline Embed Code -->
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-charcoal mb-4">Pertanyaan Umum</h2>
+                <p class="text-lg text-charcoal max-w-3xl mx-auto">Temukan jawaban untuk pertanyaan yang sering diajukan</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="bg-champagne rounded-2xl p-6">
+                    <div class="flex justify-between items-center cursor-pointer faq-toggle">
+                        <h3 class="font-heading text-xl font-bold">Apakah tas ini original?</h3>
+                        <i class="fas fa-chevron-down text-gold"></i>
+                    </div>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-charcoal">Ya, Retro Shoulder Square Bag adalah produk original dari Leather Bag dengan kualitas terjamin dan dilengkapi dengan garansi resmi.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-champagne rounded-2xl p-6">
+                    <div class="flex justify-between items-center cursor-pointer faq-toggle">
+                        <h3 class="font-heading text-xl font-bold">Bagaimana cara perawatan tas ini?</h3>
+                        <i class="fas fa-chevron-down text-gold"></i>
+                    </div>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-charcoal">Gunakan kain lembut yang sedikit dibasahi untuk membersihkan permukaan tas. Hindari penggunaan bahan kimia yang keras. Simpan tas di tempat kering dan gunakan dust bag yang disediakan ketika tidak digunakan.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-champagne rounded-2xl p-6">
+                    <div class="flex justify-between items-center cursor-pointer faq-toggle">
+                        <h3 class="font-heading text-xl font-bold">Berapa lama proses pengiriman?</h3>
+                        <i class="fas fa-chevron-down text-gold"></i>
+                    </div>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-charcoal">Pengiriman biasanya memakan waktu 2-5 hari kerja tergantung lokasi Anda. Kami bekerja sama dengan kurir terpercaya untuk memastikan tas Anda sampai dengan aman.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-champagne rounded-2xl p-6">
+                    <div class="flex justify-between items-center cursor-pointer faq-toggle">
+                        <h3 class="font-heading text-xl font-bold">Apakah bisa bayar di tempat (COD)?</h3>
+                        <i class="fas fa-chevron-down text-gold"></i>
+                    </div>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-charcoal">Ya, kami menyediakan layanan Cash on Delivery (COD) untuk wilayah Jakarta, Bandung, Surabaya, dan kota-kota besar lainnya. Cek ketersediaan COD di kota Anda dengan menghubungi kami.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <h3>Tentang Kami</h3>
-                    <p>Menghadirkan busana muslimah berkualitas tinggi dengan desain elegan dan harga terjangkau.</p>
-                </div>
-                <div class="footer-column">
-                    <h3>Kontak</h3>
-                    <ul>
-                        <li><i class="fas fa-phone"></i> 0852-3669-9497</li>
-                        <li><i class="fas fa-envelope"></i> cs@abayaqismina.com</li>
-                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Link Cepat</h3>
-                    <ul>
-                        <li><a href="#order">Pesan Sekarang</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                        <li><a href="#">Syarat & Ketentuan</a></li>
-                        <li><a href="#">Kebijakan Privasi</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Follow Kami</h3>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-tiktok"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <footer class="bg-charcoal text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-heading text-2xl font-bold text-gold mb-4">Leather Bag</h3>
+                    <p class="mb-4">Menyediakan tas berkualitas tinggi dengan desain elegan untuk penampilan terbaik Anda.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-gold transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gold transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gold transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
                     </div>
                 </div>
+                
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-gold transition-colors">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Katalog Produk</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Karir</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Bantuan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-gold transition-colors">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Pengembalian</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-gold mr-2"></i>
+                            <span>081252355305</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-gold mr-2"></i>
+                            <span>info@leatherbag.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gold mr-2"></i>
+                            <span>Jakarta, Indonesia</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <div class="copyright">
-                &copy; 2023 Abaya Qismina. All Rights Reserved.
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p>&copy; 2023 Leather Bag. All rights reserved.</p>
             </div>
         </div>
     </footer>
-    
-    <!-- Popup -->
-    <div class="popup" id="popup">
-        <div class="popup-header">
-            <h4>Promo Spesial!</h4>
-            <button class="popup-close" id="popup-close">&times;</button>
-        </div>
-        <div class="popup-content">
-            <img src="https://cdn.orderonline.id/uploads/images_6217421750595683690.jpeg" alt="Abaya Qismina" class="popup-img">
-            <div class="popup-text">
-                <strong>Diskon 45% Hari Ini!</strong> Dapatkan Abaya Qismina dengan harga Rp245.000 saja. Stok terbatas!
+
+    <!-- Sticky CTA Button -->
+    <div class="sticky-cta" id="sticky-cta">
+        <div class="bg-charcoal text-white py-4 px-6 shadow-lg">
+            <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <img src="https://nava.orderonline.id/retro-shoulder-square-bag" alt="Retro Shoulder Square Bag" class="w-16 h-16 object-cover rounded-lg mr-4">
+                    <div>
+                        <div class="font-bold">Retro Shoulder Square Bag</div>
+                        <div class="flex items-center">
+                            <span class="text-gold font-bold text-xl">Rp 186.956</span>
+                            <span class="line-through text-sm ml-2">Rp 299.999</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#order" class="bg-gold text-black font-bold py-3 px-6 rounded-lg hover:bg-yellow-500 transition-colors text-center">
+                    <i class="fas fa-shopping-bag mr-2"></i>Pesan Sekarang
+                </a>
             </div>
         </div>
     </div>
-    
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281252355305?text=Halo,%20saya%20ingin%20bertanya%20tentang%20Retro%20Shoulder%20Square%20Bag" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-lg z-40 hover:bg-green-600 transition-colors">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
     <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.remove('hidden');
+        });
+        
+        document.getElementById('close-menu').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+        
+        // FAQ Toggle
+        document.querySelectorAll('.faq-toggle').forEach(function(toggle) {
+            toggle.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                if (content.classList.contains('hidden')) {
+                    content.classList.remove('hidden');
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                } else {
+                    content.classList.add('hidden');
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                }
+            });
+        });
+        
         // Countdown Timer
         function updateCountdown() {
             const now = new Date();
-            const endOfDay = new Date();
-            endOfDay.setHours(23, 59, 59, 0);
+            const target = new Date();
+            target.setHours(23, 59, 59, 999);
             
-            const diff = endOfDay - now;
+            const diff = target - now;
             
-            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            if (diff <= 0) {
+                document.getElementById('countdown').innerHTML = '<div class="col-span-3 text-xl font-bold">Penawaran telah berakhir!</div>';
+                return;
+            }
+            
+            const hours = Math.floor(diff / (1000 * 60 * 60));
             const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
             const seconds = Math.floor((diff % (1000 * 60)) / 1000);
             
-            document.getElementById('countdown').textContent = 
-                `Promo berakhir dalam: ${Math.floor(hours)}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
         }
         
         setInterval(updateCountdown, 1000);
         updateCountdown();
         
-        // Popup
-        setTimeout(() => {
-            document.getElementById('popup').classList.add('show');
-        }, 5000);
-        
-        document.getElementById('popup-close').addEventListener('click', () => {
-            document.getElementById('popup').classList.remove('show');
+        // Sticky CTA
+        window.addEventListener('scroll', function() {
+            const stickyCta = document.getElementById('sticky-cta');
+            if (window.scrollY > 500) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
         });
         
-        // Smooth scrolling
+        // Smooth scrolling for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
+            anchor.addEventListener('click', function (e) {
                 e.preventDefault();
                 
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
             });
         });
+        
+        // Lazy loading for images
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.dataset.src;
+            });
+        } else {
+            // Fallback for browsers that don't support lazy loading
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js';
+            document.body.appendChild(script);
+        }
+        
+        // Initialize animations on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                
+                // If element is in viewport
+                if(position.top < window.innerHeight && position.bottom >= 0) {
+                    element.classList.add('animated');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
     </script>
 </body>
 </html>
